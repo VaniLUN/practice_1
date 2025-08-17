@@ -1,0 +1,58 @@
+final List<Map<String, dynamic>> goodsGridData = [
+  {
+    'id': '00000000',
+    'image': 'lib/assets/images/nike2.jpg',
+    'title': 'NIKE AIR FORCE 1',
+    'price': '12 399 Р.',
+    'sizes': '38-47',
+  },
+  {
+    'id': '00000001',
+    'image': 'lib/assets/images/nike2.jpg',
+    'title': 'NIKE AIR FORCE 1',
+    'price': '14 399 Р.',
+    'sizes': '38-47',
+  },
+  {
+    'id': '00000002',
+    'image': 'lib/assets/images/nike2.jpg',
+    'title': 'NIKE AIR FORCE 1',
+    'price': '12 399 Р.',
+    'sizes': '38-47',
+  },
+  {
+    'id': '00000003',
+    'image': 'lib/assets/images/nike2.jpg',
+    'title': 'NIKE AIR FORCE 1',
+    'price': '12 399 Р.',
+    'sizes': '38-47',
+  },
+  {
+    'id': '00000004',
+    'image': 'lib/assets/images/nike2.jpg',
+    'title': 'NIKE AIR FORCE 1',
+    'price': '12 399 Р.',
+    'sizes': '38-47',
+  },
+  {
+    'id': '00000005',
+    'image': 'lib/assets/images/nike2.jpg',
+    'title': 'NIKE AIR FORCE 1',
+    'price': '12 399 Р.',
+    'sizes': '38-47',
+  },
+  {
+    'id': '00000006',
+    'image': 'lib/assets/images/nike2.jpg',
+    'title': 'NIKE AIR FORCE 1',
+    'price': '12 399 Р.',
+    'sizes': '38-47',
+  },
+  {
+    'id': '00000007',
+    'image': 'lib/assets/images/nike2.jpg',
+    'title': 'NIKE AIR FORCE 1',
+    'price': '12 399 Р.',
+    'sizes': '38-47',
+  },
+];
